@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Creativity | Fit Focus Hub</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&amp;family=Open+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+    <link rel="icon" href="favicon.ico">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+    <div id="container">
+
+        <!-- Header -->
+        <header>
+            <a class="brand" href="index.html">
+                <img src="images/logo.png" alt="Fit Focus Hub logo, the letters FF in a ring.">
+                <span>Fit Focus Hub<small>Find your focus. Build your strength.</small></span>
+            </a>
+
+            <!-- Nav bar -->
+            <nav>
+                <ul>
+                    <li><a href="index.html">About Us</a></li>
+                    <li><a href="register.html">Membership Registration</a></li>
+                    <li><a class="active" href="creativity.html" aria-current="page">Creativity</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+
+            <!-- feauture explanations -->
+            <section id="how-it-works" class="section">
+                <h1>Weekly Goal Tracker</h1>
+                <p>Staying consistent is easier when you can see your progress. Use this tracker to set how many workouts you want to finish this week, then log each one as you complete it.</p>
+                <h2>How to use it</h2>
+                <ol class="features">
+                    <li>Type a goal from 1 to 14 workouts and press <strong>Set Goal</strong>.</li>
+                    <li>Press <strong>Log a Workout</strong> each time you finish a session.</li>
+                    <li>Watch the bar fill up. It turns green when you reach your goal.</li>
+                    <li>Press <strong>Reset</strong> to start a new week.</li>
+                </ol>
+            </section>
+
+            <!-- Interactive goal tracker (controlled by the .js file) -->
+            <section id="tracker-section" class="section soft split">
+                <div id="tracker">
+                    <h2>Your Goal</h2>
+
+                    <label for="goalInput">Workouts this week (1 to 14):</label>
+                    <div class="tracker-row">
+                        <input type="number" id="goalInput" name="goalInput" placeholder="For example, 5">
+                        <button type="button" id="setGoalBtn" class="btn">Set Goal</button>
+                    </div>
+                    <p class="error-msg" id="goal-error" aria-live="polite"></p>
+
+                    <h3>Progress</h3>
+                    <div id="progress-track" role="progressbar" aria-label="Weekly workout progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+                        <div id="progress-fill"></div>
+                    </div>
+                    <p id="progress-text">0 of 0 workouts (0%)</p>
+
+                    <div class="button-row">
+                        <button type="button" id="logBtn" class="btn">Log a Workout</button>
+                        <button type="button" id="resetBtn" class="btn secondary">Reset</button>
+                    </div>
+
+                    <p id="tracker-message" role="status"></p>
+                </div>
+
+                <img class="rounded" src="images/goals.jpg" alt="A person writing a workout plan in a notebook next to a water bottle">
+            </section>
+
+        </main>
+
+        <!-- Image credits for the images on this page -->
+        <section class="credits">
+            <h2>Image Credits</h2>
+            <ul>
+                <li>Goals image: Ahmed on Pexels (www.pexels.com/license). <a href="https://www.pexels.com/photo/woman-planning-in-a-notebook-19905189/" target="_blank" rel="noopener">Original page</a></li>
+                <li>Logo: Own work.</li>
+            </ul>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <p>&copy; <span id="year"></span> Fit Focus Hub. Fictional gym for a student project.</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>

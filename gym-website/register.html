@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Membership Registration | Fit Focus Hub</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&amp;family=Open+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+    <link rel="icon" href="favicon.ico">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+    <div id="container">
+
+        <!-- Header -->
+        <header>
+            <a class="brand" href="index.html">
+                <img src="images/logo.png" alt="Fit Focus Hub logo, the letters FF in a ring.">
+                <span>Fit Focus Hub<small>Find your focus. Build your strength.</small></span>
+            </a>
+
+            <!-- Nav bar -->
+            <nav>
+                <ul>
+                    <li><a href="index.html">About Us</a></li>
+                    <li><a class="active" href="register.html" aria-current="page">Membership Registration</a></li>
+                    <li><a href="creativity.html">Creativity</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+
+            <!-- Heading and introduction -->
+            <section id="intro" class="section">
+                <h1>Join Fit Focus Hub</h1>
+                <p>Fill in the form below to start your membership. Every field is required. Your details are checked in your browser and are not sent anywhere, because this is a student project.</p>
+            </section>
+
+            <!-- Registration form with two fieldsets (personal info and membership details),
+                 and the checkbox + submit button. Each field has an id so the .js file can find it
+                 and as mentioned in the tips on the project description to add the novalidate. -->
+            <section id="registration" class="section soft">
+                <h2>Membership Registration</h2>
+                <form id="registration-form" novalidate>
+
+                    <p id="form-success" class="success hidden" role="status"></p>
+
+                    <fieldset>
+                        <legend>Personal Info</legend>
+
+                        <label for="fullName">Full Name:</label>
+                        <input type="text" id="fullName" name="fullName" placeholder="Tony Stank" required>
+                        <p class="error-msg" id="fullName-error" aria-live="polite"></p>
+
+                        <label for="email">Email Address:</label>
+                        <input type="email" id="email" name="email" placeholder="abc123@domain.com" required>
+                        <p class="error-msg" id="email-error" aria-live="polite"></p>
+
+                        <label for="phone">Phone Number:</label>
+                        <input type="tel" id="phone" name="phone" placeholder="123-456-7890 or (123) 456-7890" required>
+                        <p class="error-msg" id="phone-error" aria-live="polite"></p>
+
+                        <label for="age">Age (16 to 99):</label>
+                        <input type="number" id="age" name="age" placeholder="Enter your age here" required>
+                        <p class="error-msg" id="age-error" aria-live="polite"></p>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Membership Details</legend>
+
+                        <label for="membershipType">Membership Type:</label>
+                        <select id="membershipType" name="membershipType" required>
+                            <option value="">Select a membership type</option>
+                            <option value="basic">Basic</option>
+                            <option value="premium">Premium</option>
+                            <option value="student">Student</option>
+                            <option value="family">Family</option>
+                        </select>
+                        <p class="price-display" id="price-display"></p>
+                        <p class="error-msg" id="membershipType-error" aria-live="polite"></p>
+
+                        <label for="goals">Fitness Goals (at least 10 characters):</label>
+                        <textarea id="goals" name="goals" rows="4" placeholder="Tell us what you want to achieve" required></textarea>
+                        <p class="error-msg" id="goals-error" aria-live="polite"></p>
+
+                        <fieldset class="choices">
+                            <legend>Preferred Workout Time:</legend>
+                            <label class="choice" for="time-morning"><input type="radio" id="time-morning" name="workoutTime" value="morning">Morning</label>
+                            <label class="choice" for="time-afternoon"><input type="radio" id="time-afternoon" name="workoutTime" value="afternoon">Afternoon</label>
+                            <label class="choice" for="time-evening"><input type="radio" id="time-evening" name="workoutTime" value="evening">Evening</label>
+                            <p class="error-msg" id="workoutTime-error" aria-live="polite"></p>
+                        </fieldset>
+
+                        <label for="emergencyContact">Emergency Contact Name:</label>
+                        <input type="text" id="emergencyContact" name="emergencyContact" placeholder="Name of someone we can call" required>
+                        <p class="error-msg" id="emergencyContact-error" aria-live="polite"></p>
+                    </fieldset>
+
+                    <label class="choice" for="terms"><input type="checkbox" id="terms" name="terms" required>I agree to the Terms &amp; Conditions and the cancellation policy below.</label>
+                    <p class="error-msg" id="terms-error" aria-live="polite"></p>
+
+                    <div class="button-row">
+                        <button type="submit" id="submit-btn" class="btn">Join Now</button>
+                        <button type="reset" id="reset-btn" class="btn secondary">Clear Form</button>
+                    </div>
+                </form>
+            </section>
+
+            <!-- Membership plans and policies (table) with a gym image -->
+            <section id="plans" class="section split">
+                <div>
+                    <h2>Plans and Policies</h2>
+                    <table>
+                        <caption>Monthly membership plans</caption>
+                        <thead>
+                            <tr>
+                                <th scope="col">Plan</th>
+                                <th scope="col">Price</th>
+                                <th scope="col">What is included</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><th scope="row">Basic</th><td>$29/month</td><td>Open gym and cardio zone</td></tr>
+                            <tr><th scope="row">Premium</th><td>$59/month</td><td>Open gym, all classes and sauna</td></tr>
+                            <tr><th scope="row">Student</th><td>$19/month</td><td>Open gym with a valid student ID</td></tr>
+                            <tr><th scope="row">Family</th><td>$89/month</td><td>Up to 4 people, open gym and childcare</td></tr>
+                        </tbody>
+                    </table>
+                    <p class="policy"><strong>Cancellation policy:</strong> cancel any time with 30 days&rsquo; notice. No refunds on the current month.</p>
+                </div>
+                <img class="rounded" src="images/gym-floor.jpg" alt="Members lifting weights on the gym floor">
+            </section>
+
+        </main>
+
+        <!-- Image credits for the images on this page -->
+        <section class="credits">
+            <h2>Image Credits</h2>
+            <ul>
+                <li>Gym floor image: Max Vakhtbovych on Pexels (www.pexels.com/license). <a href="https://www.pexels.com/photo/interior-of-modern-fitness-club-with-various-machines-and-equipment-7031705/" target="_blank" rel="noopener">Original Image</a></li>
+                <li>Logo: Own work.</li>
+            </ul>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <p>&copy; <span id="year"></span> Fit Focus Hub. Fictional gym for a student project.</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>

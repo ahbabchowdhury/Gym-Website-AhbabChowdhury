@@ -1,0 +1,584 @@
+/*
+Project: Fit Focus Hub (Final Project)
+File Name: styles.css
+Creator: Ahbab Chowdhury
+*/
+
+/* CSS Reset + Box Sizing */
+body, header, nav, main, footer, h1, h2, h3, p, div, img, ul, ol, figure, figcaption, section, article, aside, dl, dd, address {
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+/* === Mobile First, Body, Typography and responsive images. === */
+body {
+    background-color: #f3f5f7;
+    color: hsl(215, 30%, 18%);
+    font-family: 'Open Sans', Arial, sans-serif;
+    font-size: 1em;
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+h1, h2, h3 {
+    font-family: 'Montserrat', Arial, sans-serif;
+    line-height: 1.2;
+}
+
+h1 {
+    font-size: 2em;
+    margin-bottom: 15px;
+    text-shadow: 2px 2px 4px #b3b3b3;
+}
+
+h2 {
+    font-size: 1.5em;
+    margin: 20px 0 10px 0;
+}
+
+h3 {
+    font-size: 1.2em;
+    margin-bottom: 8px;
+}
+
+p {
+    margin-bottom: 1em;
+}
+
+a {
+    color: rgb(0, 120, 112);
+    font-weight: 600;
+}
+
+.rounded {
+    border-radius: 8px;
+}
+
+.role {
+    color: rgb(0, 120, 112);
+    font-weight: 600;
+    font-size: 0.9em;
+    margin-bottom: 8px;
+}
+
+/* Header and Navigation */
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    background-color: hsl(215, 50%, 15%);
+    color: white;
+    padding: 15px 5% 10px 5%;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: white;
+    text-decoration: none;
+    font-family: 'Montserrat', Arial, sans-serif;
+    font-size: 1.4em;
+    line-height: 1.2;
+}
+
+.brand img {
+    width: 50px;
+}
+
+.brand small {
+    display: block;
+    font-family: 'Open Sans', Arial, sans-serif;
+    font-size: 0.5em;
+    font-weight: 400;
+    color: hsl(45, 90%, 65%);
+}
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 6px;
+    list-style: none;
+}
+
+nav a {
+    display: block;
+    color: white;
+    padding: 8px 12px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.9em;
+    border-bottom: 3px solid transparent;
+}
+
+nav a:hover {
+    color: hsl(45, 90%, 65%);
+}
+
+nav a.active {
+    color: hsl(45, 90%, 65%);
+    border-bottom: 3px solid hsl(45, 90%, 65%);
+}
+
+#hero {
+    position: relative;
+    height: 260px;
+}
+
+#hero img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+#hero figcaption {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    padding: 12px;
+    background-color: rgba(0, 0, 0, 0.55);
+    color: white;
+    text-align: center;
+    font-weight: 600;
+}
+
+/* Page Sections */
+.section {
+    padding: 30px 5%;
+}
+
+.soft {
+    background-color: #e4ecf1;
+}
+
+.split {
+    display: grid;
+    gap: 25px;
+}
+
+.split > img,
+.split > iframe {
+    width: 100%;
+}
+
+/* Lists */
+.features {
+    margin-left: 25px;
+    margin-bottom: 15px;
+}
+
+.features li {
+    padding: 3px 0;
+}
+
+dt {
+    font-weight: bold;
+    padding-top: 12px;
+}
+
+dd {
+    padding-bottom: 5px;
+    margin-left: 20px;
+}
+
+/* Trainers Section (Using CSS Grid) */
+.team {
+    margin-bottom: 20px;
+}
+
+.team img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    object-position: center 20%;
+}
+
+.team figcaption {
+    font-size: 0.85em;
+    color: #555;
+    padding-top: 6px;
+}
+
+.cards {
+    display: grid;
+    gap: 20px;
+}
+
+.card {
+    background-color: white;
+    padding: 20px;
+    border-top: 5px solid rgb(0, 170, 160);
+    border-radius: 8px;
+    box-shadow: 3px 3px 8px #b3b3b3;
+}
+
+.card p {
+    margin-bottom: 0;
+}
+
+.card .role {
+    margin-bottom: 8px;
+}
+
+/* Styled Aside */
+.testimonial {
+    margin-bottom: 20px;
+    padding: 15px 20px;
+    background-color: hsl(45, 90%, 90%);
+    border-left: 5px solid hsl(45, 90%, 55%);
+    font-style: italic;
+}
+
+.testimonial p {
+    margin-bottom: 5px;
+}
+
+.testimonial .role {
+    font-style: normal;
+    margin-bottom: 0;
+}
+
+.clearfix:after {
+    content: '';
+    display: block;
+    clear: both;
+}
+
+/* Styled Tables */
+table {
+    width: 100%;
+    border: 1px solid #000;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+caption {
+    font-weight: bold;
+    padding: 8px;
+}
+
+th, td {
+    border: 1px solid #aab4bd;
+    padding: 8px;
+    text-align: left;
+}
+
+thead th {
+    background-color: hsl(215, 50%, 15%);
+    color: white;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #dfe8ee;
+}
+
+/*Styled Forms*/
+form {
+    background-color: white;
+    padding: 5%;
+    border: 1px solid #aab4bd;
+    border-radius: 8px;
+}
+
+fieldset {
+    border: 1px solid #aab4bd;
+    padding: 4%;
+    margin-bottom: 20px;
+}
+
+legend {
+    font-family: 'Montserrat', Arial, sans-serif;
+    font-weight: bold;
+    font-size: 1.1em;
+    padding: 0 8px;
+}
+
+label {
+    display: block;
+    padding-top: 10px;
+    font-weight: 600;
+    font-size: 0.95em;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="number"],
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 4px;
+    border: 2px solid #7d8a96;
+    border-radius: 4px;
+    background-color: white;
+    font-family: 'Open Sans', Arial, sans-serif;
+    font-size: 1em;
+}
+
+.choices {
+    border: 0;
+    padding: 0;
+    margin: 15px 0 0 0;
+}
+
+.choices legend {
+    font-family: 'Open Sans', Arial, sans-serif;
+    font-size: 0.95em;
+    padding: 0;
+}
+
+.choice {
+    display: block;
+    padding: 6px 0;
+    font-weight: 400;
+}
+
+.choice input {
+    margin-right: 8px;
+}
+
+.price-display {
+    margin: 6px 0 0 0;
+    font-weight: 600;
+    color: rgb(0, 120, 112);
+}
+
+.button-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.btn {
+    padding: 12px 30px;
+    border: none;
+    border-radius: 10px;
+    background-color: rgb(0, 120, 112);
+    color: white;
+    font-family: 'Montserrat', Arial, sans-serif;
+    font-weight: 600;
+    font-size: 1em;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: hsl(215, 50%, 15%);
+}
+
+.btn.secondary {
+    background-color: #5c6b78;
+}
+
+/* For JavaScript Styles (error, invalid, success, hidden) */
+.error-msg {
+    margin: 4px 0 0 0;
+    font-size: 0.9em;
+    font-weight: 600;
+    color: rgb(179, 38, 30);
+}
+
+input.invalid,
+select.invalid,
+textarea.invalid {
+    border-color: red;
+    background-color: hsl(8, 100%, 97%);
+}
+
+input.valid,
+select.valid,
+textarea.valid {
+    border-color: hsl(150, 60%, 35%);
+}
+
+.success {
+    margin-bottom: 20px;
+    padding: 12px 16px;
+    background-color: hsl(150, 50%, 90%);
+    border-left: 5px solid hsl(150, 60%, 30%);
+    color: hsl(150, 60%, 15%);
+    font-weight: 600;
+}
+
+.hidden {
+    display: none;
+}
+
+.policy {
+    margin-top: 15px;
+}
+
+/* Goal Tracker Stylings for Creativity Page */
+.tracker-row {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+}
+
+.tracker-row input {
+    flex: 1;
+}
+
+#progress-track {
+    width: 100%;
+    height: 28px;
+    background-color: #cfd8df;
+    border: 2px solid hsl(215, 50%, 15%);
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+#progress-fill {
+    width: 0%;
+    height: 100%;
+    background-color: rgb(0, 170, 160);
+    transition: width 0.4s ease;
+}
+
+#progress-fill.complete {
+    background-color: hsl(150, 60%, 35%);
+}
+
+#progress-text {
+    margin-top: 8px;
+    font-weight: 600;
+}
+
+#tracker-message {
+    margin-top: 15px;
+    padding: 10px 14px;
+    border-left: 5px solid hsl(45, 90%, 55%);
+    background-color: white;
+}
+
+#tracker-message.success {
+    border-left-color: hsl(150, 60%, 30%);
+}
+
+/* Visit Us Address, Social Links and Map */
+address {
+    font-style: normal;
+    margin-bottom: 15px;
+}
+
+.social a {
+    display: inline-block;
+    margin-right: 15px;
+}
+
+.map {
+    border: 2px solid #000;
+    width: 100%;
+    height: 280px;
+}
+
+/* Image Credits */
+.credits {
+    padding: 20px 5%;
+    background-color: #dde3e8;
+    font-size: 0.85em;
+}
+
+.credits h2 {
+    font-size: 1.1em;
+    margin: 0 0 8px 0;
+}
+
+.credits ul {
+    margin-left: 20px;
+}
+
+/* Footer Styling */
+footer {
+    background-color: hsl(215, 50%, 12%);
+    color: #d6dde3;
+    padding: 20px 5%;
+    text-align: center;
+    font-size: 0.85em;
+    opacity: 0.95;
+}
+
+footer p {
+    margin-bottom: 0;
+}
+
+/* Tablet viewport */
+@media screen and (min-width: 600px) {
+
+    h1 {
+        font-size: 2.5em;
+    }
+
+    header {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    #hero {
+        height: 340px;
+    }
+
+    .section {
+        padding: 50px 5%;
+    }
+
+    .cards {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .team img {
+        height: 300px;
+    }
+
+    .map {
+        height: 320px;
+    }
+
+}
+
+/* Desktop viewport */
+@media screen and (min-width: 1024px) {
+
+    #hero {
+        height: 480px;
+    }
+
+    .split {
+        grid-template-columns: 1fr 1fr;
+        gap: 40px 5%;
+        align-items: start;
+    }
+
+    .team img {
+        height: 380px;
+    }
+
+    /* Testimonial */
+    .testimonial {
+        float: right;
+        width: 300px;
+        margin: 0 0 15px 20px;
+    }
+
+    #hours table {
+        width: calc(100% - 330px);
+    }
+
+    .map {
+        height: 360px;
+    }
+
+}
